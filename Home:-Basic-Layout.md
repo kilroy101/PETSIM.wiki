@@ -10,4 +10,4 @@ There are 4 branches and each has a specific use that follows:
 
 
 Useful Links: 
-Guide for installing Geant4: https://github.com/kilroy101/PETSIM/blob/master/Geant4%20Installation-Usage%20on%20Linux.pdf
+Guide for installing Geant4: https://github.com/kilroy101/PETSIM/blob/master/Documentation/Geant4%20Installation-Usage%20on%20Linux.pdf
